@@ -1,3 +1,4 @@
+https://ais-dev-idgoypickokjkamyaojyyw-166463389910.asia-northeast1.run.app/
 How to Use Backdrop Studio
 1. Pick a Backdrop Design
 Use the top workspace tabs to switch between three watermark-free WebGL shaders:
@@ -20,3 +21,5 @@ Remove any old cdn.aidesigner.ai/effects/runtime/v1.js <script> tag and paste th
 Scroll to Download Loop Animation (GIF & Video).
 Choose Animated GIF or Looping Video, then select a resolution (720p, 1080p, 2K QHD, 4K UHD 3840×2160, or 1:1 square up to 4K), loop continuity (Ping-Pong for crisp Riso Dither or Crossfade for smooth smoke and glass), duration (2s–6s), and frame rate (15–30 fps).
 Click Render & Download to preview and save the finished loop directly from your browser.
+
+https://ais-dev-idgoypickokjkamyaojyyw-166463389910.asia-northeast1.run.app/
