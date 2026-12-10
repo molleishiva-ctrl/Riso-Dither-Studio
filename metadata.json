@@ -1,0 +1,6 @@
+{
+  "name": "Riso Dither Studio",
+  "description": "Watermark-free WebGL risograph Bayer dither backdrop studio and drop-in code generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
